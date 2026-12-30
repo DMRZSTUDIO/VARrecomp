@@ -1,0 +1,34 @@
+[
+  {
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "title": { "en": "First public release", "ko": "첫 정식 배포" },
+    "changes": [
+      {
+        "kind": "added",
+        "en": "Estimate the size and time for selected VAR packages before repacking them without ZIP compression.",
+        "ko": "선택한 VAR의 예상 크기와 작업 시간을 확인하고 ZIP 압축 없이 다시 묶을 수 있습니다."
+      },
+      {
+        "kind": "added",
+        "en": "Keep the original modification date to preserve date-based sorting in VaM.",
+        "ko": "VaM의 날짜순 정렬이 바뀌지 않도록 원본 수정 날짜를 유지할 수 있습니다."
+      },
+      {
+        "kind": "added",
+        "en": "Back up originals, restore selected packages and manage backups in one window.",
+        "ko": "한 창에서 원본을 백업하고, 선택한 패키지를 복구하거나 백업을 관리할 수 있습니다."
+      },
+      {
+        "kind": "added",
+        "en": "Search and sort packages by status, size, modification date or last repack date.",
+        "ko": "파일을 검색하고 상태, 크기, 수정 날짜, 최근 재압축 날짜로 정렬할 수 있습니다."
+      },
+      {
+        "kind": "added",
+        "en": "Choose English or Korean, switch between four themes and customize startup and animation preferences.",
+        "ko": "한국어와 영어, 네 가지 테마를 지원합니다. 시작 옵션과 작업 애니메이션도 설정할 수 있습니다."
+      }
+    ]
+  }
+]

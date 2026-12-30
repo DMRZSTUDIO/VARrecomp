@@ -1,0 +1,49 @@
+name: Bug report / 오류 제보
+description: Report unexpected behavior in English or Korean. 한국어나 영어로 작성해 주세요.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Use made-up filenames. Do not attach VARs, backups, raw logs, account details or unredacted screenshots. If a replacement needs review, do not repeat the operation just to reproduce it.
+
+        **공개 게시판입니다.** 가상 파일명을 사용하고 VAR, 백업, 원본 로그, 계정 정보, 개인정보가 보이는 화면은 올리지 마세요. ‘확인 필요’ 상태라면 오류 재현을 위해 작업을 반복하지 마세요.
+  - type: input
+    id: environment
+    attributes:
+      label: VARrecomp and Windows versions / 앱 및 Windows 버전
+      placeholder: "VARrecomp 1.0.0, Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps before the problem / 문제가 발생하기 전까지의 순서
+      description: Include the selected options. 선택한 옵션도 적어 주세요.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results / 예상 결과와 실제 결과
+      description: Include any error code, without paths or file names. 오류 코드가 있다면 경로와 파일명을 제외하고 적어 주세요.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Reviewed diagnostics (optional) / 검토한 진단 정보 (선택)
+      description: |
+        Use **Copy diagnostics** next to **Recent activity**, then review the text. Do not paste the activity log. Leave this blank if the app does not start.
+
+        **최근 활동** 옆의 **진단 정보 복사**를 이용하고 내용을 확인해 주세요. 활동 기록 자체는 붙여넣지 마세요. 앱이 실행되지 않으면 비워 두세요.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / 개인정보
+      options:
+        - label: I removed private details from this report. / 공개하면 안 되는 정보를 제거했습니다.
+          required: true
