@@ -2,34 +2,51 @@ DMRZ Source-Available License 1.0
 
 VARrecomp · DMRZ STUDIO
 
-This is a source-available license, not an open-source license. It covers only rights that DMRZ STUDIO can grant in VARrecomp, including its source code, executable and accompanying materials.
+You may use VARrecomp to make paid content. You may share the original and publish modified versions for free under the conditions below. This is a source-available license, not an open-source license.
 
-1. Use as a tool
+1. Scope and permission
 
-DMRZ STUDIO grants you a worldwide, nonexclusive, royalty-free license under the following terms. You may run VARrecomp for personal or business purposes, including creating and selling your own content. This license does not apply to your work merely because you processed it with VARrecomp. It grants no rights to third-party VAR files or their contents.
+These terms cover VARrecomp, its source, executable, translations and documentation.
 
-2. Source code and private changes
+DMRZ STUDIO and each contributor directly grant every recipient, including DMRZ STUDIO, a worldwide, nonexclusive, royalty-free license to use, copy, build, translate, modify, combine and distribute their respective contributions under these terms. Each grants only rights they can license and keeps their own rights. The grant lasts for the term of those rights and cannot be revoked while the recipient complies. No transfer of ownership or sublicensing is required.
 
-You may copy, study, analyze, build and modify the source for your own use. Keep your modifications and unofficial builds private. Do not distribute modified source, modified executables or unofficial builds, even for free.
+2. Use and private changes
+
+You may run the tool for personal or business use, including to create and sell your own content. You may inspect, test and modify it privately without publishing your changes. Using the tool does not place your files or output under this license, or grant rights to anyone else's VARs or their contents.
 
 3. Sharing originals
 
-You may share the complete, unmodified official source distribution or the unmodified official EXE free of charge. Keep this license, credits and third-party notices intact. For the official EXE, the embedded notices suffice. Recipients receive these permissions directly from DMRZ STUDIO.
+You may share the complete, unchanged official source or the unchanged official EXE for free. Keep the license, credits and third-party notices intact. The official EXE may be shared by itself because it contains these notices.
 
-4. Commercial restrictions
+4. Creating and distributing derivatives
 
-Do not sell, rent, sublicense or charge for access to VARrecomp or its code. Do not bundle it with a paid offering or incorporate or reuse its code in a commercial product or service. These limits do not restrict the use of VARrecomp as a tool under section 1.
+You may publish and redistribute translations, modified source, unofficial builds and further derivatives for free without prior approval. These conditions apply at every level of derivation:
 
-5. Artwork and third-party materials
+Every publicly distributed derivative must be maintained in a public GitHub fork of the official VARrecomp repository or of another fork in its network. Publish the complete corresponding source for each distributed version in that fork. Maintain links to the official project and the immediate source on which the derivative is based. Private modifications and private use do not require a fork.
 
-You may retain the included DMRZ names, logos, icons and characters in permitted copies and private builds. This license does not grant permission to reuse them separately or imply endorsement. Third-party components, fonts, logos and other materials remain subject to their own terms. This license does not restrict rights granted by those terms.
+- Apply this exact license to the covered work and your changes, include its full text, and impose no additional restrictions. Preserve existing credits and third-party notices.
+- Make the source, including changes, build files and instructions, available free of charge throughout distribution. Executables may be shared outside GitHub. Wherever you distribute them, provide a link to the corresponding fork and identify the exact source revision for the build.
+- Credit DMRZ STUDIO and prior contributors. Identify the maintainer, the base version, the changes, the immediate source and the official project: https://github.com/DMRZSTUDIO/VARrecomp
+- Clearly mark the derivative as unofficial in its repository, on distribution pages and in any distributed app. Distinguish its publisher, update channel and support contacts from the official ones. Do not imply official approval or endorsement.
 
-6. Other rights
+If you redistribute an unchanged derivative, keep its existing fork link, source reference and notices. You do not need to create another fork. Section 3 covers unchanged official copies and section 5 covers integration into official releases.
 
-Nothing here limits rights under applicable law, including exceptions to copyright, or rights granted by GitHub's terms for public repositories, including viewing and forking on GitHub. Other uses of protected DMRZ STUDIO materials require separate permission from DMRZ STUDIO.
+5. Contributions and official releases
 
-7. Warranty and liability
+When you submit changes for inclusion or distribute them under these terms, you grant the rights in section 1 for those changes. Contribute only material you are entitled to license. Keep separately licensed third-party components distinct and comply with their terms.
 
-To the extent permitted by applicable law, DMRZ STUDIO provides VARrecomp as is, without warranties, and is not liable for damage or data loss arising from its use. Back up important files before using the software.
+DMRZ STUDIO may select, adapt and integrate all or part of these contributions into official VARrecomp releases without separate approval or payment. It need not accept any contribution. It must preserve attribution, keep the contributions under these same terms, publish corresponding source and build instructions, and distribute the integrated version for free. Only DMRZ STUDIO may designate a release as official. This permission does not authorize commercial relicensing of contributions.
+
+6. Commercial restrictions and donations
+
+Do not sell or rent the program or its code, charge for access, bundle either with a paid offering, or incorporate either into a commercial product or service. Using the tool as described in section 2 is allowed. Voluntary donations are allowed only if access, features and update timing do not depend on payment.
+
+7. Names, artwork and separate materials
+
+You may use the VARrecomp name to identify a derivative and keep the supplied names, logos, icons, characters and animations within the app. Do not reuse these assets separately or imply endorsement. Third-party components, fonts and other third-party materials retain their own licenses. Separately distributed benchmark VAR packages are governed by their own terms, not this license.
+
+8. Other rights and disclaimer
+
+Nothing here restricts statutory rights, copyright exceptions or rights under GitHub's terms, including viewing and forking public repositories. To the extent permitted by law, DMRZ STUDIO and contributors provide the software as is, without warranty or liability for loss or damage, including data loss. Back up important files before use.
 
 If a translation differs from this English text, the English text controls to the extent permitted by law.

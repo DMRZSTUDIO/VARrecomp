@@ -51,4 +51,20 @@ The output is `target\release\varrecomp.exe` with the MSVC runtime linked static
 
 DMRZ STUDIO designed and directed VARrecomp. OpenAI Codex generated most of the code.
 
-The [DMRZ Source-Available License 1.0](LICENSE) ([한국어](LICENSE.ko.md)) permits using the tool to make commercial content, private modifications and free sharing of unmodified originals under its terms. It does not permit selling the program, bundling it with paid offerings, distributing modified versions, incorporating the code into commercial products or reusing the branding separately. Third-party components and fonts retain their own licenses. Their notices are available offline in **Help → About** and in [the bundled archive](assets/third-party-notices.zip).
+The [DMRZ Source-Available License 1.0](LICENSE) ([한국어](LICENSE.ko.md)) allows private changes, use as a tool to create paid content, and free sharing of the unmodified official EXE or complete source. This is a source-available project, not open source.
+
+Do not sell or rent the program or code, charge for access, include it in a paid bundle or incorporate it into a commercial product or service. Donations must be optional and must not affect access, features or update timing.
+
+### Translations, forks and contributions
+
+You may publish a translation, a modified build or a derivative of another fork **for free without prior approval**. No fork is needed for private changes or for sharing the unchanged official release. To distribute a derivative publicly:
+
+1. **Use a public GitHub fork** of [VARrecomp](https://github.com/DMRZSTUDIO/VARrecomp) or of another fork in its network. Keep links to the original project and your immediate source. Identify the maintainer, base version and changes. Preserve the full license, credits and third-party notices. Apply the same terms to your changes.
+2. Publish the complete matching source, build files and instructions in that fork for free. Keep them available while distributing the version. You can share executables outside GitHub. Include the fork link and exact source revision with every download. A link to the commit in the fork identifies both.
+3. Mark the repository, downloads and app as unofficial. Distinguish the publisher, support and update links from DMRZ STUDIO's. An example title is **VARrecomp 1.0.0 — Unofficial Chinese translation**. We recommend separate settings folders and shortcut names to avoid conflicts with the official app.
+
+If you reshare an unchanged derivative, keep its existing fork link, source revision and notices. You do not need to create another fork.
+
+Contributors keep their rights. Only submit or distribute work you have permission to contribute. Everyone may build on released changes under the same terms. DMRZ STUDIO may select and adapt contributions for a free official release with attribution and source, without additional approval or payment. Submitting a pull request to the official project is optional.
+
+Keep the supplied artwork within VARrecomp; do not reuse it separately or imply endorsement. Third-party components and fonts retain their own licenses. Their notices are available offline in **Help → About** and in [the bundled archive](assets/third-party-notices.zip). Separate benchmark VAR packages follow their own terms.

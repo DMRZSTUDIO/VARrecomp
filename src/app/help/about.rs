@@ -168,8 +168,8 @@ pub(super) fn show(ui: &mut Ui, l: Language, view: &mut View) -> Option<ProjectL
                 }
             }
         });
-        ui.add_space(4.);
-        ui.weak(l.pick("You can use this tool to make paid content and share the unchanged original for free. Do not sell the app, include it in a paid bundle, or distribute modified versions.", "유료 콘텐츠 제작에 사용할 수 있고 원본 그대로 무료 공유할 수 있습니다. 앱 판매, 유료 묶음 제공, 수정본 배포는 금지됩니다."));
+        // Leave room to scroll the last buttons clear of the activity divider.
+        ui.add_space(24.);
     });
     clicked
 }

@@ -10,8 +10,8 @@ const SECTIONS: &[(&str, &str, &str, &str, &str)] = &[
         "overview",
         "What VARrecomp does",
         "프로그램 개요",
-        "A VAR is a package of files for Virt-A-Mate (VaM). When VaM reads a file compressed inside the package, it first has to undo that extra compression.\n\nVARrecomp removes this extra step by repacking the same files without ZIP compression. Images and audio keep their original quality. Files that were already compressed as images or audio stay that way. No extra folder of unpacked files is created.\n\nThe VAR may take up more disk space. Loading may improve, depending on your packages, storage, processor, cache and scene. This does not raise the frame rate. Packages already stored without ZIP compression are skipped without rewriting or creating a new backup.",
-        "VAR 파일은 Virt-A-Mate(VaM)에서 사용하는 여러 파일을 하나로 묶은 패키지입니다. 패키지 안에서 파일이 한 번 더 압축되어 있으면 VaM은 그 압축을 풀어야 내용을 읽을 수 있습니다.\n\nVARrecomp의 ‘재압축’은 이 추가 압축을 풀고, 같은 파일을 다시 압축하지 않은 채 하나의 VAR 파일로 묶는 작업입니다. 이미지나 음원의 형식과 품질은 그대로이며, 풀어낸 파일을 별도 폴더에 남기지 않습니다.\n\nVAR 용량은 커질 수 있습니다. 로딩 시간은 줄어들 수 있지만 원래 압축 상태, 저장장치, CPU, 캐시와 장면에 따라 다릅니다. 프레임 속도(FPS)를 높이는 기능은 아닙니다. 내부 파일이 모두 무압축이면 해당 VAR 파일을 다시 쓰거나 새로 백업하지 않고 건너뜁니다.",
+        "A VAR is a package of files for Virt-A-Mate (VaM). VaM must decompress each ZIP-compressed file it reads from the package.\n\nVARrecomp removes only this ZIP compression and repacks the same files into one VAR. Images and audio keep their original format and quality. No extracted files are left behind. The VAR may take up more disk space.\n\nIn our VaM tests, some resources loaded faster from the repacked VAR than from the original. This does not guarantee that the whole scene will load faster. VARrecomp is not designed to increase the frame rate (FPS).",
+        "VAR 파일은 Virt-A-Mate(VaM)에서 사용하는 이미지, 음원 등을 하나로 묶은 패키지입니다. 내부 파일에 ZIP 압축이 적용되어 있으면 VaM은 파일을 불러올 때 이 압축을 풀어야 합니다.\n\nVARrecomp는 이 ZIP 압축만 풀고 같은 파일을 하나의 VAR로 다시 묶습니다. 이미지와 음원의 형식과 품질은 그대로이며, 풀어낸 파일을 별도 폴더에 남기지 않습니다. VAR 용량은 늘어날 수 있습니다.\n\nVaM에서 원본과 재압축본을 비교했을 때, 재압축 후 같은 리소스를 더 빨리 불러온 사례가 있었습니다. 장면 전체의 로딩 시간이 줄어든다는 보장은 없으며, 프레임 속도(FPS)를 높이는 기능은 아닙니다.",
     ),
     (
         "background",
@@ -24,8 +24,8 @@ const SECTIONS: &[(&str, &str, &str, &str, &str)] = &[
         "expectations",
         "Loading speed and disk usage",
         "로딩 속도와 디스크 사용량",
-        "VaM may load a package faster when it has less to decompress. Results vary with the package, drive and cache. VARs already stored without ZIP compression are skipped.\n\nExample: repacking a 100 MB VAR to 112 MB needs 112 MB of free space for the new file. The first backup moves the original without copying it. After replacement, disk use increases by 112 MB if you created a new backup, or by 12 MB if you skipped backup creation or already had a backup.",
-        "VaM이 압축을 풀 일이 줄어들면 로딩이 빨라질 수 있습니다. 체감 속도는 패키지 구성과 저장장치, 캐시 상태에 따라 다릅니다. 이미 무압축인 패키지는 건너뜁니다.\n\n예를 들어 100 MB VAR을 112 MB로 재압축하면 새 파일을 쓸 공간 112 MB가 필요합니다. 첫 백업은 원본을 복사하지 않고 이동하므로 별도 공간을 차지하지 않습니다. 작업 후 디스크 사용량은 새로 백업하면 112 MB, 기존 백업이 있거나 백업 생성을 끄면 12 MB 늘어납니다.",
+        "A higher ZIP compression ratio does not necessarily mean a larger reduction in load time. Resources can load faster even when the VAR barely grows. The difference depends on which files VaM reads, your CPU, storage and cache.\n\nIf none of its files use ZIP compression, VARrecomp skips the package without rewriting it or creating a new backup.\n\nExample: repacking a 100 MB VAR to 112 MB needs 112 MB of free space for the new file. The first backup moves the original without copying it. After replacement, disk use increases by 112 MB if you created a new backup, or by 12 MB if you skipped backup creation or already had a backup.",
+        "ZIP 압축률이 높다고 로딩 시간이 더 많이 줄어드는 것은 아닙니다. 재압축 후 용량이 거의 늘지 않아도 리소스를 더 빨리 불러올 수 있습니다. 효과는 불러오는 파일의 종류와 구성, CPU 성능, 저장장치, 캐시 상태에 따라 다릅니다.\n\n내부 파일이 모두 무압축이면 해당 VAR을 다시 쓰거나 새로 백업하지 않고 건너뜁니다.\n\n예를 들어 100 MB VAR을 112 MB로 재압축하면 새 파일을 쓸 공간 112 MB가 필요합니다. 첫 백업은 원본을 복사하지 않고 이동하므로 별도 공간을 차지하지 않습니다. 작업 후 디스크 사용량은 새로 백업하면 112 MB, 기존 백업이 있거나 백업 생성을 끄면 12 MB 늘어납니다.",
     ),
     (
         "workflow",
@@ -184,16 +184,14 @@ const SECTIONS: &[(&str, &str, &str, &str, &str)] = &[
         concat!(
             "Run VARrecomp ",
             env!("VARRECOMP_DISPLAY_VERSION"),
-            ".exe. You do not need Python, development tools, WebView2 or separate language/image files. Help, translations and the icon are compiled into the EXE. Settings and package backups remain separate user data. Distribute only VARrecomp ",
-            env!("VARRECOMP_DISPLAY_VERSION"),
-            ".exe. Read the VARrecomp license and third-party notices offline under Help → About. See Help → Changelog for the changes in this copy. The links in About open in your browser only when clicked. Before posting a public issue, use Copy diagnostics and check the text for personal information.\n\nSettings → Create / update desktop shortcut creates a shortcut to this EXE. When updating, run the new EXE and choose Create / update desktop shortcut to replace the recognized link in the same location. After moving the EXE, inspect the existing desktop shortcut. If it points to the old location, remove only that shortcut (not the EXE or any packages), then run the moved EXE and choose Create / update desktop shortcut again. An existing shortcut pointing elsewhere or containing custom settings is not silently overwritten. Keep unrelated or customized shortcuts."
+            ".exe. You do not need Python, development tools, WebView2 or separate language/image files. Help, translations and the icon are compiled into the EXE. Settings and package backups remain separate user data. ",
+            "Read the VARrecomp license and third-party notices offline under Help → About. See Help → Changelog for the changes in this copy. The links in About open in your browser only when clicked. Before posting a public issue, use Copy diagnostics and check the text for personal information.\n\nSettings → Create / update desktop shortcut creates a shortcut to this EXE. When updating, run the new EXE and choose Create / update desktop shortcut to replace the recognized link in the same location. After moving the EXE, inspect the existing desktop shortcut. If it points to the old location, remove only that shortcut (not the EXE or any packages), then run the moved EXE and choose Create / update desktop shortcut again. An existing shortcut pointing elsewhere or containing custom settings is not silently overwritten. Keep unrelated or customized shortcuts."
         ),
         concat!(
             "VARrecomp ",
             env!("VARRECOMP_DISPLAY_VERSION"),
-            ".exe를 실행하면 됩니다. Python·개발 도구·WebView2나 별도 언어·이미지 파일을 설치할 필요가 없습니다. 설명서·번역·아이콘은 EXE에 포함합니다. 설정과 패키지 백업은 별도 사용자 데이터로 저장합니다. 배포할 때는 VARrecomp ",
-            env!("VARRECOMP_DISPLAY_VERSION"),
-            ".exe 하나만 전달합니다. 도움말 → 프로그램 정보에서 VARrecomp 이용 조건과 외부 라이선스를 인터넷 없이 읽을 수 있습니다. 이 버전의 변경 사항은 도움말 → 업데이트 내역에서 확인하세요. 외부 링크는 클릭할 때만 브라우저에서 열립니다. 공개 오류 제보 전에는 진단 정보 복사를 사용하고 개인정보가 없는지 확인하세요.\n\n‘환경설정 → 바탕화면 바로가기 만들기·갱신’을 누르면 현재 EXE를 가리키는 VARrecomp 바로가기가 만들어집니다. 업데이트 시 새 EXE에서 이 버튼을 눌러 같은 위치의 기존 바로가기를 갱신하세요. EXE를 이동한 뒤에는 기존 바탕화면 바로가기의 대상을 확인하세요. 이전 위치를 가리킨다면 그 바로가기만 삭제하고(EXE나 패키지는 삭제하지 않음), 이동한 EXE를 실행하여 ‘바탕화면 바로가기 만들기·갱신’을 다시 누르세요. 다른 위치를 가리키거나 사용자 설정이 있는 바로가기는 임의로 덮어쓰지 않습니다. 다른 프로그램의 바로가기와 사용자 지정 바로가기는 유지하세요."
+            ".exe를 실행하면 됩니다. Python·개발 도구·WebView2나 별도 언어·이미지 파일을 설치할 필요가 없습니다. 설명서·번역·아이콘은 EXE에 포함합니다. 설정과 패키지 백업은 별도 사용자 데이터로 저장합니다. ",
+            "도움말 → 프로그램 정보에서 VARrecomp 이용 조건과 외부 라이선스를 인터넷 없이 읽을 수 있습니다. 이 버전의 변경 사항은 도움말 → 업데이트 내역에서 확인하세요. 외부 링크는 클릭할 때만 브라우저에서 열립니다. 공개 오류 제보 전에는 진단 정보 복사를 사용하고 개인정보가 없는지 확인하세요.\n\n‘환경설정 → 바탕화면 바로가기 만들기·갱신’을 누르면 현재 EXE를 가리키는 VARrecomp 바로가기가 만들어집니다. 업데이트 시 새 EXE에서 이 버튼을 눌러 같은 위치의 기존 바로가기를 갱신하세요. EXE를 이동한 뒤에는 기존 바탕화면 바로가기의 대상을 확인하세요. 이전 위치를 가리킨다면 그 바로가기만 삭제하고(EXE나 패키지는 삭제하지 않음), 이동한 EXE를 실행하여 ‘바탕화면 바로가기 만들기·갱신’을 다시 누르세요. 다른 위치를 가리키거나 사용자 설정이 있는 바로가기는 임의로 덮어쓰지 않습니다. 다른 프로그램의 바로가기와 사용자 지정 바로가기는 유지하세요."
         ),
     ),
 ];
